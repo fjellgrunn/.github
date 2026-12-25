@@ -1,0 +1,729 @@
+{
+  "bridge": {
+    "art": "item-bridge",
+    "description": "Plan and verify data transfers",
+    "diagram": "diagrams.html?language=typescript#flow-item-bridge",
+    "family": "bridge",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "item-bridge.html?language=typescript",
+    "title": "Item Bridge"
+  },
+  "cache": {
+    "art": "cache",
+    "description": "Fresh reads and invalidation",
+    "diagram": "diagrams.html?language=typescript#flow-cache",
+    "family": "cache",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "cache.html?language=typescript",
+    "title": "Cache"
+  },
+  "client-api": {
+    "art": "client-api",
+    "description": "Item operations over HTTP",
+    "diagram": "diagrams.html?language=typescript#flow-client-api",
+    "family": "client-api",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "client-api.html?language=typescript",
+    "title": "Client API"
+  },
+  "common-config": {
+    "art": "common-config",
+    "description": "Shared development settings",
+    "diagram": "diagrams.html?language=typescript#flow-common-config",
+    "family": "common-config",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "common-config.html?language=typescript",
+    "title": "Common Config"
+  },
+  "conformance": {
+    "art": "conformance",
+    "description": "Shared checks for three languages",
+    "label": "Test suite",
+    "page": "portable.html#tools",
+    "title": "Conformance"
+  },
+  "contracts": {
+    "art": "contracts",
+    "description": "Check the answers an API returns",
+    "diagram": "diagrams.html?language=typescript#flow-contracts",
+    "family": "contracts",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "contracts.html?language=typescript",
+    "title": "Contracts"
+  },
+  "core": {
+    "art": "core",
+    "description": "Keys and shared operations",
+    "diagram": "diagrams.html?language=typescript#flow-core",
+    "family": "core",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "core.html?language=typescript",
+    "title": "Core"
+  },
+  "docs-template": {
+    "art": "gh-docs-template",
+    "description": "Shared documentation tools",
+    "label": "TypeScript",
+    "page": "components.html",
+    "title": "Docs Template"
+  },
+  "doctor": {
+    "art": "doctor",
+    "description": "Check a project against its contract",
+    "label": "Command line",
+    "page": "portable.html#tools",
+    "title": "Doctor"
+  },
+  "example-rust-react": {
+    "art": "rust-react",
+    "description": "PostgreSQL, REST and GraphQL",
+    "label": "Rust + React",
+    "page": "rust-react.html",
+    "title": "Travel Ledger"
+  },
+  "example-team": {
+    "art": "team",
+    "description": "Keep the score through a transfer",
+    "label": "Example",
+    "page": "team.html",
+    "title": "Fjell Cup"
+  },
+  "express-router": {
+    "art": "express-router",
+    "description": "Connect routes to domain operations",
+    "diagram": "diagrams.html?language=typescript#flow-express-router",
+    "family": "express-router",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "express-router.html?language=typescript",
+    "title": "Express Router"
+  },
+  "graph-api": {
+    "art": "graph",
+    "description": "Query records and relationships",
+    "diagram": "diagrams.html?language=typescript#flow-graph",
+    "family": "graph-api",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "graph.html?language=typescript",
+    "title": "Graph API"
+  },
+  "graph-planner": {
+    "art": "graph-planner",
+    "description": "Plan reads across relationships",
+    "diagram": "diagrams.html?language=typescript#flow-graph-planner",
+    "family": "graph-planner",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "graph-planner.html?language=typescript",
+    "title": "Graph Planner"
+  },
+  "http-api": {
+    "art": "http-api",
+    "description": "Requests and responses",
+    "diagram": "diagrams.html?language=typescript#flow-http-api",
+    "family": "http-api",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "http-api.html?language=typescript",
+    "title": "HTTP API"
+  },
+  "lib": {
+    "art": "lib",
+    "description": "Operations for your data model",
+    "diagram": "diagrams.html?language=typescript#flow-lib",
+    "family": "lib",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "lib.html?language=typescript",
+    "title": "Lib"
+  },
+  "lib-firestore": {
+    "art": "lib-firestore",
+    "description": "Document storage",
+    "diagram": "diagrams.html?language=typescript#flow-lib-firestore",
+    "family": "lib-firestore",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "lib-firestore.html?language=typescript",
+    "title": "Firestore"
+  },
+  "lib-fs": {
+    "art": "lib-fs",
+    "description": "Store Items in files",
+    "diagram": "diagrams.html?language=typescript#flow-lib-fs",
+    "family": "lib-fs",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "lib-fs.html?language=typescript",
+    "title": "File System"
+  },
+  "lib-gcs": {
+    "art": "lib-gcs",
+    "description": "Object names and typed keys",
+    "diagram": "diagrams.html?language=typescript#flow-lib-gcs",
+    "family": "lib-gcs",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "lib-gcs.html?language=typescript",
+    "title": "Cloud Storage"
+  },
+  "lib-sequelize": {
+    "art": "lib-sequelize",
+    "description": "Relational storage",
+    "diagram": "diagrams.html?language=typescript#flow-lib-sequelize",
+    "family": "lib-sequelize",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "lib-sequelize.html?language=typescript",
+    "title": "Sequelize"
+  },
+  "logging": {
+    "art": "logging",
+    "description": "Trace application operations",
+    "diagram": "diagrams.html?language=typescript#flow-logging",
+    "family": "logging",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "logging.html?language=typescript",
+    "title": "Logging"
+  },
+  "mcp": {
+    "art": "mcp",
+    "description": "Local checks for coding agents",
+    "label": "Agent tools",
+    "page": "agents.html#portable",
+    "title": "MCP"
+  },
+  "providers": {
+    "art": "providers",
+    "description": "Items and view state in React",
+    "diagram": "diagrams.html?language=typescript#flow-providers",
+    "family": "providers",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "providers.html?language=typescript",
+    "title": "React Providers"
+  },
+  "python": {
+    "art": "languages",
+    "description": "Build with the Python libraries",
+    "label": "Language guide",
+    "page": "languages.html#python",
+    "title": "Python"
+  },
+  "python-bridge": {
+    "art": "item-bridge",
+    "description": "Plan and verify data transfers",
+    "diagram": "diagrams.html?language=python#flow-item-bridge",
+    "family": "bridge",
+    "label": "Python",
+    "lang": "python",
+    "page": "item-bridge.html?language=python",
+    "title": "Item Bridge"
+  },
+  "python-cache": {
+    "art": "cache",
+    "description": "Fresh reads and invalidation",
+    "diagram": "diagrams.html?language=python#flow-cache",
+    "family": "cache",
+    "label": "Python",
+    "lang": "python",
+    "page": "cache.html?language=python",
+    "title": "Cache"
+  },
+  "python-client-api": {
+    "art": "client-api",
+    "description": "Item operations over HTTP",
+    "diagram": "diagrams.html?language=python#flow-client-api",
+    "family": "client-api",
+    "label": "Python",
+    "lang": "python",
+    "page": "client-api.html?language=python",
+    "title": "Client API"
+  },
+  "python-contracts": {
+    "art": "contracts",
+    "description": "Check the answers an API returns",
+    "diagram": "diagrams.html?language=python#flow-contracts",
+    "family": "contracts",
+    "label": "Python",
+    "lang": "python",
+    "page": "contracts.html?language=python",
+    "title": "Contracts"
+  },
+  "python-core": {
+    "art": "core",
+    "description": "Keys and shared operations",
+    "diagram": "diagrams.html?language=python#flow-core",
+    "family": "core",
+    "label": "Python",
+    "lang": "python",
+    "page": "core.html?language=python",
+    "title": "Core"
+  },
+  "python-graph-api": {
+    "art": "graph",
+    "description": "Query records and relationships",
+    "diagram": "diagrams.html?language=python#flow-graph",
+    "family": "graph-api",
+    "label": "Python",
+    "lang": "python",
+    "page": "graph.html?language=python",
+    "title": "Graph API"
+  },
+  "python-graph-planner": {
+    "art": "graph-planner",
+    "description": "Plan reads across relationships",
+    "diagram": "diagrams.html?language=python#flow-graph-planner",
+    "family": "graph-planner",
+    "label": "Python",
+    "lang": "python",
+    "page": "graph-planner.html?language=python",
+    "title": "Graph Planner"
+  },
+  "python-http-api": {
+    "art": "http-api",
+    "description": "Requests and responses",
+    "diagram": "diagrams.html?language=python#flow-http-api",
+    "family": "http-api",
+    "label": "Python",
+    "lang": "python",
+    "page": "http-api.html?language=python",
+    "title": "HTTP API"
+  },
+  "python-lib": {
+    "art": "lib",
+    "description": "Operations for your data model",
+    "diagram": "diagrams.html?language=python#flow-lib",
+    "family": "lib",
+    "label": "Python",
+    "lang": "python",
+    "page": "lib.html?language=python",
+    "title": "Lib"
+  },
+  "python-lib-firestore": {
+    "art": "lib-firestore",
+    "description": "Document storage",
+    "diagram": "diagrams.html?language=python#flow-lib-firestore",
+    "family": "lib-firestore",
+    "label": "Python",
+    "lang": "python",
+    "page": "lib-firestore.html?language=python",
+    "title": "Firestore"
+  },
+  "python-lib-fs": {
+    "art": "lib-fs",
+    "description": "Store Items in files",
+    "diagram": "diagrams.html?language=python#flow-lib-fs",
+    "family": "lib-fs",
+    "label": "Python",
+    "lang": "python",
+    "page": "lib-fs.html?language=python",
+    "title": "File System"
+  },
+  "python-lib-gcs": {
+    "art": "lib-gcs",
+    "description": "Object names and typed keys",
+    "diagram": "diagrams.html?language=python#flow-lib-gcs",
+    "family": "lib-gcs",
+    "label": "Python",
+    "lang": "python",
+    "page": "lib-gcs.html?language=python",
+    "title": "Cloud Storage"
+  },
+  "python-lib-sql": {
+    "art": "lib-sequelize",
+    "description": "PostgreSQL and SQLite",
+    "diagram": "diagrams.html?language=python#flow-lib-sequelize",
+    "family": "lib-sequelize",
+    "label": "Python",
+    "lang": "python",
+    "page": "lib-sequelize.html?language=python",
+    "title": "SQL"
+  },
+  "python-logging": {
+    "art": "logging",
+    "description": "Trace application operations",
+    "diagram": "diagrams.html?language=python#flow-logging",
+    "family": "logging",
+    "label": "Python",
+    "lang": "python",
+    "page": "logging.html?language=python",
+    "title": "Logging"
+  },
+  "python-registry": {
+    "art": "registry",
+    "description": "Find a library by role",
+    "diagram": "diagrams.html?language=python#flow-registry",
+    "family": "registry",
+    "label": "Python",
+    "lang": "python",
+    "page": "registry.html?language=python",
+    "title": "Registry"
+  },
+  "python-router": {
+    "art": "express-router",
+    "description": "Connect routes to domain operations",
+    "diagram": "diagrams.html?language=python#flow-express-router",
+    "family": "express-router",
+    "label": "Python",
+    "lang": "python",
+    "page": "express-router.html?language=python",
+    "title": "Router"
+  },
+  "python-schema": {
+    "art": "schema",
+    "description": "Describe a portable Item",
+    "diagram": "diagrams.html?language=python#flow-schema",
+    "family": "schema",
+    "label": "Python",
+    "lang": "python",
+    "page": "schema.html?language=python",
+    "title": "Schema"
+  },
+  "python-sync": {
+    "art": "sync",
+    "description": "Reconcile offline changes",
+    "diagram": "diagrams.html?language=python#flow-sync",
+    "family": "sync",
+    "label": "Python",
+    "lang": "python",
+    "page": "sync.html?language=python",
+    "title": "Sync"
+  },
+  "python-time": {
+    "art": "time",
+    "description": "Ask what was known on a given date",
+    "diagram": "diagrams.html?language=python#flow-time",
+    "family": "time",
+    "label": "Python",
+    "lang": "python",
+    "page": "time.html?language=python",
+    "title": "Time"
+  },
+  "python-types": {
+    "art": "types",
+    "description": "Primary and contained Items",
+    "diagram": "diagrams.html?language=python#flow-types",
+    "family": "types",
+    "label": "Python",
+    "lang": "python",
+    "page": "types.html?language=python",
+    "title": "Types"
+  },
+  "python-validation": {
+    "art": "validation",
+    "description": "Check keys and records at the boundary",
+    "diagram": "diagrams.html?language=python#flow-validation",
+    "family": "validation",
+    "label": "Python",
+    "lang": "python",
+    "page": "validation.html?language=python",
+    "title": "Validation"
+  },
+  "registry": {
+    "art": "registry",
+    "description": "Find a library by role",
+    "diagram": "diagrams.html?language=typescript#flow-registry",
+    "family": "registry",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "registry.html?language=typescript",
+    "title": "Registry"
+  },
+  "rust": {
+    "art": "getting-started",
+    "description": "Build with the Rust libraries",
+    "label": "Language guide",
+    "page": "languages.html#rust",
+    "title": "Rust"
+  },
+  "rust-bridge": {
+    "art": "item-bridge",
+    "description": "Plan and verify data transfers",
+    "diagram": "diagrams.html?language=rust#flow-item-bridge",
+    "family": "bridge",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "item-bridge.html?language=rust",
+    "title": "Item Bridge"
+  },
+  "rust-cache": {
+    "art": "cache",
+    "description": "Fresh reads and invalidation",
+    "diagram": "diagrams.html?language=rust#flow-cache",
+    "family": "cache",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "cache.html?language=rust",
+    "title": "Cache"
+  },
+  "rust-client-api": {
+    "art": "client-api",
+    "description": "Item operations over HTTP",
+    "diagram": "diagrams.html?language=rust#flow-client-api",
+    "family": "client-api",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "client-api.html?language=rust",
+    "title": "Client API"
+  },
+  "rust-contracts": {
+    "art": "contracts",
+    "description": "Check the answers an API returns",
+    "diagram": "diagrams.html?language=rust#flow-contracts",
+    "family": "contracts",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "contracts.html?language=rust",
+    "title": "Contracts"
+  },
+  "rust-core": {
+    "art": "core",
+    "description": "Keys and shared operations",
+    "diagram": "diagrams.html?language=rust#flow-core",
+    "family": "core",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "core.html?language=rust",
+    "title": "Core"
+  },
+  "rust-graph-api": {
+    "art": "graph",
+    "description": "Query records and relationships",
+    "diagram": "diagrams.html?language=rust#flow-graph",
+    "family": "graph-api",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "graph.html?language=rust",
+    "title": "Graph API"
+  },
+  "rust-graph-planner": {
+    "art": "graph-planner",
+    "description": "Plan reads across relationships",
+    "diagram": "diagrams.html?language=rust#flow-graph-planner",
+    "family": "graph-planner",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "graph-planner.html?language=rust",
+    "title": "Graph Planner"
+  },
+  "rust-http-api": {
+    "art": "http-api",
+    "description": "Requests and responses",
+    "diagram": "diagrams.html?language=rust#flow-http-api",
+    "family": "http-api",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "http-api.html?language=rust",
+    "title": "HTTP API"
+  },
+  "rust-lib": {
+    "art": "lib",
+    "description": "Operations for your data model",
+    "diagram": "diagrams.html?language=rust#flow-lib",
+    "family": "lib",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "lib.html?language=rust",
+    "title": "Lib"
+  },
+  "rust-lib-firestore": {
+    "art": "lib-firestore",
+    "description": "Document storage",
+    "diagram": "diagrams.html?language=rust#flow-lib-firestore",
+    "family": "lib-firestore",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "lib-firestore.html?language=rust",
+    "title": "Firestore"
+  },
+  "rust-lib-fs": {
+    "art": "lib-fs",
+    "description": "Store Items in files",
+    "diagram": "diagrams.html?language=rust#flow-lib-fs",
+    "family": "lib-fs",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "lib-fs.html?language=rust",
+    "title": "File System"
+  },
+  "rust-lib-gcs": {
+    "art": "lib-gcs",
+    "description": "Object names and typed keys",
+    "diagram": "diagrams.html?language=rust#flow-lib-gcs",
+    "family": "lib-gcs",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "lib-gcs.html?language=rust",
+    "title": "Cloud Storage"
+  },
+  "rust-lib-sql": {
+    "art": "lib-sequelize",
+    "description": "PostgreSQL and SQLite",
+    "diagram": "diagrams.html?language=rust#flow-lib-sequelize",
+    "family": "lib-sequelize",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "lib-sequelize.html?language=rust",
+    "title": "SQL"
+  },
+  "rust-logging": {
+    "art": "logging",
+    "description": "Trace application operations",
+    "diagram": "diagrams.html?language=rust#flow-logging",
+    "family": "logging",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "logging.html?language=rust",
+    "title": "Logging"
+  },
+  "rust-registry": {
+    "art": "registry",
+    "description": "Find a library by role",
+    "diagram": "diagrams.html?language=rust#flow-registry",
+    "family": "registry",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "registry.html?language=rust",
+    "title": "Registry"
+  },
+  "rust-router": {
+    "art": "express-router",
+    "description": "Connect routes to domain operations",
+    "diagram": "diagrams.html?language=rust#flow-express-router",
+    "family": "express-router",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "express-router.html?language=rust",
+    "title": "Router"
+  },
+  "rust-schema": {
+    "art": "schema",
+    "description": "Describe a portable Item",
+    "diagram": "diagrams.html?language=rust#flow-schema",
+    "family": "schema",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "schema.html?language=rust",
+    "title": "Schema"
+  },
+  "rust-sync": {
+    "art": "sync",
+    "description": "Reconcile offline changes",
+    "diagram": "diagrams.html?language=rust#flow-sync",
+    "family": "sync",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "sync.html?language=rust",
+    "title": "Sync"
+  },
+  "rust-time": {
+    "art": "time",
+    "description": "Ask what was known on a given date",
+    "diagram": "diagrams.html?language=rust#flow-time",
+    "family": "time",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "time.html?language=rust",
+    "title": "Time"
+  },
+  "rust-types": {
+    "art": "types",
+    "description": "Primary and contained Items",
+    "diagram": "diagrams.html?language=rust#flow-types",
+    "family": "types",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "types.html?language=rust",
+    "title": "Types"
+  },
+  "rust-validation": {
+    "art": "validation",
+    "description": "Check keys and records at the boundary",
+    "diagram": "diagrams.html?language=rust#flow-validation",
+    "family": "validation",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "validation.html?language=rust",
+    "title": "Validation"
+  },
+  "sample-app": {
+    "art": "sample-app",
+    "description": "Widgets in Next.js and Express",
+    "label": "TypeScript",
+    "page": "sample-app.html",
+    "title": "Sample App"
+  },
+  "schema": {
+    "art": "schema",
+    "description": "Describe a portable Item",
+    "diagram": "diagrams.html?language=typescript#flow-schema",
+    "family": "schema",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "schema.html?language=typescript",
+    "title": "Schema"
+  },
+  "specification": {
+    "art": "specification",
+    "description": "The Portable Item model",
+    "label": "Reference",
+    "page": "portable.html#tools",
+    "title": "Specification"
+  },
+  "studio": {
+    "art": "studio",
+    "description": "Follow a change from storage to screen",
+    "label": "Interactive lab",
+    "page": "studio/index.html",
+    "title": "Studio"
+  },
+  "sync": {
+    "art": "sync",
+    "description": "Reconcile offline changes",
+    "diagram": "diagrams.html?language=typescript#flow-sync",
+    "family": "sync",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "sync.html?language=typescript",
+    "title": "Sync"
+  },
+  "time": {
+    "art": "time",
+    "description": "Ask what was known on a given date",
+    "diagram": "diagrams.html?language=typescript#flow-time",
+    "family": "time",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "time.html?language=typescript",
+    "title": "Time"
+  },
+  "types": {
+    "art": "types",
+    "description": "Primary and contained Items",
+    "diagram": "diagrams.html?language=typescript#flow-types",
+    "family": "types",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "types.html?language=typescript",
+    "title": "Types"
+  },
+  "validation": {
+    "art": "validation",
+    "description": "Check keys and records at the boundary",
+    "diagram": "diagrams.html?language=typescript#flow-validation",
+    "family": "validation",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "validation.html?language=typescript",
+    "title": "Validation"
+  }
+}
