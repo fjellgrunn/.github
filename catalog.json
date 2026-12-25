@@ -1,4 +1,11 @@
 {
+  "books": {
+    "art": "books",
+    "description": "Five short books on Fjell",
+    "label": "Guide",
+    "page": "books.html",
+    "title": "Field Library"
+  },
   "bridge": {
     "art": "item-bridge",
     "description": "Plan and verify data transfers",
@@ -80,6 +87,20 @@
     "page": "portable.html#tools",
     "title": "Doctor"
   },
+  "example-crossing": {
+    "art": "example-crossing",
+    "description": "A team in two databases",
+    "label": "Guide",
+    "page": "example-crossing.html",
+    "title": "Database Crossing"
+  },
+  "example-matchday": {
+    "art": "example-matchday",
+    "description": "Trace one goal across three stores",
+    "label": "Guide",
+    "page": "example-matchday.html",
+    "title": "Matchday"
+  },
   "example-rust-react": {
     "art": "rust-react",
     "description": "PostgreSQL, REST and GraphQL",
@@ -144,6 +165,16 @@
     "page": "lib.html?language=typescript",
     "title": "Lib"
   },
+  "lib-duckdb": {
+    "art": "lib-duckdb",
+    "description": "Query a fixed point in time",
+    "diagram": "diagrams.html?language=typescript#flow-lib-duckdb",
+    "family": "lib-duckdb",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "lib-duckdb.html?language=typescript",
+    "title": "DuckDB"
+  },
   "lib-firestore": {
     "art": "lib-firestore",
     "description": "Document storage",
@@ -174,6 +205,26 @@
     "page": "lib-gcs.html?language=typescript",
     "title": "Cloud Storage"
   },
+  "lib-mongodb": {
+    "art": "lib-mongodb",
+    "description": "Read one team’s registrations",
+    "diagram": "diagrams.html?language=typescript#flow-lib-mongodb",
+    "family": "lib-mongodb",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "lib-mongodb.html?language=typescript",
+    "title": "MongoDB"
+  },
+  "lib-redis": {
+    "art": "lib-redis",
+    "description": "Guard a write to one key",
+    "diagram": "diagrams.html?language=typescript#flow-lib-redis",
+    "family": "lib-redis",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "lib-redis.html?language=typescript",
+    "title": "Redis"
+  },
   "lib-sequelize": {
     "art": "lib-sequelize",
     "description": "Relational storage",
@@ -200,6 +251,13 @@
     "label": "Agent tools",
     "page": "agents.html#portable",
     "title": "MCP"
+  },
+  "navigator": {
+    "art": "navigator",
+    "description": "Choose a library by its guarantees",
+    "label": "Guide",
+    "page": "navigator.html",
+    "title": "Navigator"
   },
   "providers": {
     "art": "providers",
@@ -308,6 +366,16 @@
     "page": "lib.html?language=python",
     "title": "Lib"
   },
+  "python-lib-duckdb": {
+    "art": "lib-duckdb",
+    "description": "Query a fixed point in time",
+    "diagram": "diagrams.html?language=python#flow-lib-duckdb",
+    "family": "lib-duckdb",
+    "label": "Python",
+    "lang": "python",
+    "page": "lib-duckdb.html?language=python",
+    "title": "DuckDB"
+  },
   "python-lib-firestore": {
     "art": "lib-firestore",
     "description": "Document storage",
@@ -337,6 +405,26 @@
     "lang": "python",
     "page": "lib-gcs.html?language=python",
     "title": "Cloud Storage"
+  },
+  "python-lib-mongodb": {
+    "art": "lib-mongodb",
+    "description": "Read one team’s registrations",
+    "diagram": "diagrams.html?language=python#flow-lib-mongodb",
+    "family": "lib-mongodb",
+    "label": "Python",
+    "lang": "python",
+    "page": "lib-mongodb.html?language=python",
+    "title": "MongoDB"
+  },
+  "python-lib-redis": {
+    "art": "lib-redis",
+    "description": "Guard a write to one key",
+    "diagram": "diagrams.html?language=python#flow-lib-redis",
+    "family": "lib-redis",
+    "label": "Python",
+    "lang": "python",
+    "page": "lib-redis.html?language=python",
+    "title": "Redis"
   },
   "python-lib-sql": {
     "art": "lib-sequelize",
@@ -387,6 +475,26 @@
     "lang": "python",
     "page": "schema.html?language=python",
     "title": "Schema"
+  },
+  "python-store-codec": {
+    "art": "store-codec",
+    "description": "Keep an Item’s exact address",
+    "diagram": "diagrams.html?language=python#flow-store-codec",
+    "family": "store-codec",
+    "label": "Python",
+    "lang": "python",
+    "page": "store-codec.html?language=python",
+    "title": "Store Codec"
+  },
+  "python-streamlit": {
+    "art": "streamlit",
+    "description": "Edit one player at a time",
+    "diagram": "diagrams.html?language=python#flow-streamlit",
+    "family": "streamlit",
+    "label": "Python",
+    "lang": "python",
+    "page": "streamlit.html?language=python",
+    "title": "Streamlit"
   },
   "python-sync": {
     "art": "sync",
@@ -535,6 +643,16 @@
     "page": "lib.html?language=rust",
     "title": "Lib"
   },
+  "rust-lib-duckdb": {
+    "art": "lib-duckdb",
+    "description": "Query a fixed point in time",
+    "diagram": "diagrams.html?language=rust#flow-lib-duckdb",
+    "family": "lib-duckdb",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "lib-duckdb.html?language=rust",
+    "title": "DuckDB"
+  },
   "rust-lib-firestore": {
     "art": "lib-firestore",
     "description": "Document storage",
@@ -564,6 +682,26 @@
     "lang": "rust",
     "page": "lib-gcs.html?language=rust",
     "title": "Cloud Storage"
+  },
+  "rust-lib-mongodb": {
+    "art": "lib-mongodb",
+    "description": "Read one team’s registrations",
+    "diagram": "diagrams.html?language=rust#flow-lib-mongodb",
+    "family": "lib-mongodb",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "lib-mongodb.html?language=rust",
+    "title": "MongoDB"
+  },
+  "rust-lib-redis": {
+    "art": "lib-redis",
+    "description": "Guard a write to one key",
+    "diagram": "diagrams.html?language=rust#flow-lib-redis",
+    "family": "lib-redis",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "lib-redis.html?language=rust",
+    "title": "Redis"
   },
   "rust-lib-sql": {
     "art": "lib-sequelize",
@@ -614,6 +752,16 @@
     "lang": "rust",
     "page": "schema.html?language=rust",
     "title": "Schema"
+  },
+  "rust-store-codec": {
+    "art": "store-codec",
+    "description": "Keep an Item’s exact address",
+    "diagram": "diagrams.html?language=rust#flow-store-codec",
+    "family": "store-codec",
+    "label": "Rust",
+    "lang": "rust",
+    "page": "store-codec.html?language=rust",
+    "title": "Store Codec"
   },
   "rust-sync": {
     "art": "sync",
@@ -679,6 +827,16 @@
     "page": "portable.html#tools",
     "title": "Specification"
   },
+  "store-codec": {
+    "art": "store-codec",
+    "description": "Keep an Item’s exact address",
+    "diagram": "diagrams.html?language=typescript#flow-store-codec",
+    "family": "store-codec",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "store-codec.html?language=typescript",
+    "title": "Store Codec"
+  },
   "studio": {
     "art": "studio",
     "description": "Follow a change from storage to screen",
@@ -725,5 +883,15 @@
     "lang": "typescript",
     "page": "validation.html?language=typescript",
     "title": "Validation"
+  },
+  "vue": {
+    "art": "vue",
+    "description": "Keep a live roster in sync",
+    "diagram": "diagrams.html?language=typescript#flow-vue",
+    "family": "vue",
+    "label": "TypeScript",
+    "lang": "typescript",
+    "page": "vue.html?language=typescript",
+    "title": "Vue"
   }
 }
