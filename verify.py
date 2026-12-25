@@ -64,9 +64,18 @@ def check(root):
             assert "/" not in name and name not in named, name
             named[name] = (role, lang)
     expected = (
-        set(named) | set(components["integrations"]) | {"docs-template", "sample-app"}
+        set(named) | set(components["integrations"]) | {"docs-template", "sample-app", "agent-guides"}
     )
     assert set(catalog) == expected, set(catalog) ^ expected
+    guides = read(root / "agent-docs/index.json")["components"]
+    assert {row["id"] for row in guides} == (expected - {"agent-guides"}) | {"organization"}
+    assert {row["id"] for row in guides if row["role"] in roles} == set(named)
+    entry_points = anchors(root / "agents.html")
+    for row in guides:
+        assert "guide-" + row["id"] in entry_points
+        contract = root / "agent-docs" / row["contract"]
+        assert sha256(contract.read_bytes()).hexdigest() == row["hashes"]["FJELL_AGENT.json"]
+    assert all(b["pages"] == 50 and b["chapters"][0]["part"] == "Introduction" for b in editions)
     covers = {
         f.stem: sha256(f.read_bytes()).hexdigest() for f in (ROOT / "art").glob("*.jpg")
     }

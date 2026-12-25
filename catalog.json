@@ -1,7 +1,14 @@
 {
+  "agent-guides": {
+    "art": "agents",
+    "description": "Find a task, an API and a test",
+    "label": "Guide",
+    "page": "agents.html#component-guides",
+    "title": "Agent guides"
+  },
   "books": {
     "art": "books",
-    "description": "Five short books on Fjell",
+    "description": "Five 50-page books for coding with agents",
     "label": "Guide",
     "page": "books.html",
     "title": "Field Library"
