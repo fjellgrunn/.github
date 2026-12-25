@@ -6,6 +6,8 @@
 
 New to Fjell? [Read the five books](https://getfjell.com/books.html), [trace a goal through PostgreSQL and MongoDB](https://getfjell.com/example-crossing.html) or [compare storage operations](https://getfjell.com/storage.html). [Navigator](https://getfjell.com/navigator.html) explains when a dependency helps and which test could change that decision.
 
+To check a specific package, try the [Node.js Lab](https://getfjell.com/example-node.html). Compare the result from a [published npm example](https://github.com/fjellgrunn/example-node) with a [reference check](https://getfjell.com/navigator.html#checks) before adding a dependency.
+
 This repository holds the public organization profile, Fjell mark and repository covers. Each image illustrates a role in the data model. A squirrel stores a pine cone for Cache. A bridge carries a train across the fjord for Item Bridge. Rings of a pine tree record the past for Time.
 
 Use [the vector mark](brand/fjell.svg) or the [512px PNG](brand/fjell-512.png) for a square icon. A cover is decorative. Always keep the project name, install status and essential links in readable Markdown as well.

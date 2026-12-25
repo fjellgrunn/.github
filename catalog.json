@@ -101,6 +101,13 @@
     "page": "example-matchday.html",
     "title": "Matchday"
   },
+  "example-node": {
+    "art": "example-node",
+    "description": "Sixteen checks for a real installation",
+    "label": "Guide",
+    "page": "example-node.html",
+    "title": "Node.js Lab"
+  },
   "example-rust-react": {
     "art": "rust-react",
     "description": "PostgreSQL, REST and GraphQL",
