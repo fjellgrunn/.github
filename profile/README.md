@@ -10,6 +10,14 @@ Fjell carries a typed key through those changes. Start with a **PItem** for a re
 
 **Already have one table and one reader?** A key and a database constraint may be enough. [Give Navigator the operations you need](https://getfjell.com/navigator.html) to compare a new dependency with the approach you already have.
 
+## Give your coding agent one task
+
+Start with the [guide for your package](https://getfjell.com/agents.html#component-guides). In Claude Code, point to the local `AGENTS.md` and adjacent `FJELL_AGENT.json`. In a chat without project access, attach the component's Markdown brief. Try this first.
+
+> Find the installed package and its exact version or Git revision. Show how its public API identifies entry zero under two accounts. Propose a test that fails if a reader returns the other account’s entry. Before changing code, tell me when the existing database constraint would be enough.
+
+The [offline guide reader](https://github.com/fjellgrunn/agent-guides) can match lockfile entries and check a package before installation. [Export one skill](https://getfjell.com/agents.html#skill-files) to bring its API map, task and checks into a project. Use [the two local MCP tools](https://github.com/fjellgrunn/agent-guides/blob/main/docs/clients.md#local-mcp) to find and read a single guide. Run an isolated check before accepting an answer.
+
 ## Take a working example apart
 
 | Example | Question |
@@ -23,11 +31,13 @@ Fjell carries a typed key through those changes. Start with a **PItem** for a re
 
 ## The Fjell Field Library
 
+Five 50-page books take a change from an initial brief through implementation and independent review. [Quick Start](https://getfjell.com/library/html/quickstart.html#introduction) shows how to brief an agent. [Fjell Basics](https://getfjell.com/library/html/overview.html#introduction) explains record identity across stores. Choose Node.js, Python or Rust for a working implementation.
+
 [Try the lookup](https://getfjell.com/library/html/quickstart.html#task-1). Entry 0 in account A holds 1250 cents. Switch to B and the same entry number returns 900.
 
-[<img width="143" alt="Fjell Basics" src="https://raw.githubusercontent.com/fjellgrunn/books/f333a99d148fd0a18c543899f6da4f6b6f16add4/output/cover/overview.jpg">](https://getfjell.com/library/html/overview.html) [<img width="143" alt="Fjell Quick Start" src="https://raw.githubusercontent.com/fjellgrunn/books/f333a99d148fd0a18c543899f6da4f6b6f16add4/output/cover/quickstart.jpg">](https://getfjell.com/library/html/quickstart.html) [<img width="143" alt="Fjell for Node.js" src="https://raw.githubusercontent.com/fjellgrunn/books/f333a99d148fd0a18c543899f6da4f6b6f16add4/output/cover/node.jpg">](https://getfjell.com/library/html/node.html) [<img width="143" alt="Fjell for Python" src="https://raw.githubusercontent.com/fjellgrunn/books/f333a99d148fd0a18c543899f6da4f6b6f16add4/output/cover/python.jpg">](https://getfjell.com/library/html/python.html) [<img width="143" alt="Fjell for Rust" src="https://raw.githubusercontent.com/fjellgrunn/books/f333a99d148fd0a18c543899f6da4f6b6f16add4/output/cover/rust.jpg">](https://getfjell.com/library/html/rust.html)
+[<img width="143" alt="Fjell Basics" src="https://raw.githubusercontent.com/fjellgrunn/books/6f485563919ce23b40817b0c3712391101a8a1ff/output/cover/overview.jpg">](https://getfjell.com/library/html/overview.html) [<img width="143" alt="Fjell Quick Start" src="https://raw.githubusercontent.com/fjellgrunn/books/6f485563919ce23b40817b0c3712391101a8a1ff/output/cover/quickstart.jpg">](https://getfjell.com/library/html/quickstart.html) [<img width="143" alt="Fjell for Node.js" src="https://raw.githubusercontent.com/fjellgrunn/books/6f485563919ce23b40817b0c3712391101a8a1ff/output/cover/node.jpg">](https://getfjell.com/library/html/node.html) [<img width="143" alt="Fjell for Python" src="https://raw.githubusercontent.com/fjellgrunn/books/6f485563919ce23b40817b0c3712391101a8a1ff/output/cover/python.jpg">](https://getfjell.com/library/html/python.html) [<img width="143" alt="Fjell for Rust" src="https://raw.githubusercontent.com/fjellgrunn/books/6f485563919ce23b40817b0c3712391101a8a1ff/output/cover/rust.jpg">](https://getfjell.com/library/html/rust.html)
 
-**Timothy O'Brien · Discursive** &nbsp; · &nbsp; [Read online](https://getfjell.com/books.html) · [PDF and EPUB](https://github.com/fjellgrunn/books/releases/tag/v0.2.0) · [Run the examples](https://github.com/fjellgrunn/books/tree/v0.2.0/examples)
+**Timothy O'Brien · Discursive** &nbsp; · &nbsp; [Read online](https://getfjell.com/books.html) · [PDF and EPUB](https://github.com/fjellgrunn/books/releases/tag/v0.3.0) · [Run the examples](https://github.com/fjellgrunn/books/tree/v0.3.0/examples)
 
 Open [Fjell Basics](https://getfjell.com/library/html/overview.html#task-1) for the key and its SQL equivalent, or go straight to the commands for [Node.js](https://getfjell.com/library/html/node.html#task-1), [Python](https://getfjell.com/library/html/python.html#task-1) or [Rust](https://getfjell.com/library/html/rust.html#task-1).
 

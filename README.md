@@ -6,6 +6,8 @@
 
 New to Fjell? [Read the five books](https://getfjell.com/books.html), [trace a goal through PostgreSQL and MongoDB](https://getfjell.com/example-crossing.html) or [compare storage operations](https://getfjell.com/storage.html). [Navigator](https://getfjell.com/navigator.html) explains when a dependency helps and which test could change that decision.
 
+For a coding assistant, [find a package guide](https://getfjell.com/agents.html#component-guides) or use [the offline reader](https://github.com/fjellgrunn/agent-guides). The component index records source revisions, package versions, public APIs and file digests. The [third edition](https://github.com/fjellgrunn/books/releases/tag/v0.3.0) shows how to turn a prompt into a reproducible experiment.
+
 To check a specific package, try the [Node.js Lab](https://getfjell.com/example-node.html). Compare the result from a [published npm example](https://github.com/fjellgrunn/example-node) with a [reference check](https://getfjell.com/navigator.html#checks) before adding a dependency.
 
 This repository holds the public organization profile, Fjell mark and repository covers. Each image illustrates a role in the data model. A squirrel stores a pine cone for Cache. A bridge carries a train across the fjord for Item Bridge. Rings of a pine tree record the past for Time.
