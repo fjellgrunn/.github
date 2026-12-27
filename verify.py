@@ -64,7 +64,11 @@ def check(root):
             assert "/" not in name and name not in named, name
             named[name] = (role, lang)
     expected = (
-        set(named) | set(components["integrations"]) | {"docs-template", "sample-app", "agent-guides"}
+        set(named) | set(components["integrations"]) | {
+            "docs-template", "sample-app", "agent-guides",
+            "example-adaptive", "example-peer-apps", "application-mcp",
+            "placement", "optimizer", "read-provider",
+        }
     )
     assert set(catalog) == expected, set(catalog) ^ expected
     guides = read(root / "agent-docs/index.json")["components"]
@@ -96,7 +100,14 @@ def check(root):
     book_root = (
         raw + "books/" + components["integrations"]["books"]["commit"] + "/output/"
     )
+    books = components["integrations"]["books"]
+    assert GITHUB + "books/releases/tag/v" + books["version"] in links
+    assert "https://getfjell.com/getting-started.html#sqlite" in links
+    assert "https://getfjell.com/languages.html#matrix" in links
+    assert "WHERE account_id = 'A' AND entry_id = 0" in body
     for book in editions:
+        page = "https://getfjell.com/library/" + book["files"]["html"]["href"]
+        assert f'[{book["title"]}]({page})' in body
         cover = book["files"]["jpg"]
         assert book_root + cover["href"] in links, book["id"]
         assert (
