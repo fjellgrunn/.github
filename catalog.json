@@ -1,14 +1,21 @@
 {
   "agent-guides": {
     "art": "agents",
-    "description": "Find a task, an API and a test",
+    "description": "Match versions to APIs and tests",
     "label": "Guide",
     "page": "agents.html#component-guides",
     "title": "Agent guides"
   },
+  "application-mcp": {
+    "art": "mcp",
+    "description": "Read an authorized view over MCP",
+    "label": "TypeScript",
+    "page": "agents.html#guide-application-mcp",
+    "title": "Application MCP"
+  },
   "books": {
     "art": "books",
-    "description": "Five 50-page books for coding with agents",
+    "description": "Five guides to data access with Fjell",
     "label": "Guide",
     "page": "books.html",
     "title": "Field Library"
@@ -62,7 +69,7 @@
   },
   "contracts": {
     "art": "contracts",
-    "description": "Check the answers an API returns",
+    "description": "Test query results against a contract",
     "diagram": "diagrams.html?language=typescript#flow-contracts",
     "family": "contracts",
     "label": "TypeScript",
@@ -94,16 +101,23 @@
     "page": "portable.html#tools",
     "title": "Doctor"
   },
+  "example-adaptive": {
+    "art": "storage",
+    "description": "Run four storage and query checks",
+    "label": "Examples",
+    "page": "example-adaptive.html",
+    "title": "Database labs"
+  },
   "example-crossing": {
     "art": "example-crossing",
-    "description": "A team in two databases",
+    "description": "Copy and verify records across stores",
     "label": "Guide",
     "page": "example-crossing.html",
     "title": "Database Crossing"
   },
   "example-matchday": {
     "art": "example-matchday",
-    "description": "Trace one goal across three stores",
+    "description": "Update a cached application view",
     "label": "Guide",
     "page": "example-matchday.html",
     "title": "Matchday"
@@ -115,6 +129,13 @@
     "page": "example-node.html",
     "title": "Node.js Lab"
   },
+  "example-peer-apps": {
+    "art": "sync",
+    "description": "Compare data from independent owners",
+    "label": "Examples",
+    "page": "agents.html#guide-example-peer-apps",
+    "title": "Peer examples"
+  },
   "example-rust-react": {
     "art": "rust-react",
     "description": "PostgreSQL, REST and GraphQL",
@@ -124,7 +145,7 @@
   },
   "example-team": {
     "art": "team",
-    "description": "Keep the score through a transfer",
+    "description": "Verify historical references",
     "label": "Example",
     "page": "team.html",
     "title": "Fjell Cup"
@@ -221,7 +242,7 @@
   },
   "lib-mongodb": {
     "art": "lib-mongodb",
-    "description": "Read one team’s registrations",
+    "description": "Page through records by parent key",
     "diagram": "diagrams.html?language=typescript#flow-lib-mongodb",
     "family": "lib-mongodb",
     "label": "TypeScript",
@@ -268,10 +289,24 @@
   },
   "navigator": {
     "art": "navigator",
-    "description": "Choose a library by its guarantees",
+    "description": "Compare library capabilities",
     "label": "Guide",
     "page": "navigator.html",
     "title": "Navigator"
+  },
+  "optimizer": {
+    "art": "graph-planner",
+    "description": "Compare query plans in a dry run",
+    "label": "TypeScript",
+    "page": "example-adaptive.html#plan",
+    "title": "Optimizer"
+  },
+  "placement": {
+    "art": "storage",
+    "description": "Verify archived object ranges",
+    "label": "TypeScript",
+    "page": "example-adaptive.html#archive",
+    "title": "Placement"
   },
   "providers": {
     "art": "providers",
@@ -322,7 +357,7 @@
   },
   "python-contracts": {
     "art": "contracts",
-    "description": "Check the answers an API returns",
+    "description": "Test query results against a contract",
     "diagram": "diagrams.html?language=python#flow-contracts",
     "family": "contracts",
     "label": "Python",
@@ -422,7 +457,7 @@
   },
   "python-lib-mongodb": {
     "art": "lib-mongodb",
-    "description": "Read one team’s registrations",
+    "description": "Page through records by parent key",
     "diagram": "diagrams.html?language=python#flow-lib-mongodb",
     "family": "lib-mongodb",
     "label": "Python",
@@ -522,7 +557,7 @@
   },
   "python-time": {
     "art": "time",
-    "description": "Ask what was known on a given date",
+    "description": "Query history by two dates",
     "diagram": "diagrams.html?language=python#flow-time",
     "family": "time",
     "label": "Python",
@@ -549,6 +584,13 @@
     "lang": "python",
     "page": "validation.html?language=python",
     "title": "Validation"
+  },
+  "read-provider": {
+    "art": "verification",
+    "description": "Check revisions before reading",
+    "label": "TypeScript",
+    "page": "example-adaptive.html#builds",
+    "title": "Read Provider"
   },
   "registry": {
     "art": "registry",
@@ -599,7 +641,7 @@
   },
   "rust-contracts": {
     "art": "contracts",
-    "description": "Check the answers an API returns",
+    "description": "Test query results against a contract",
     "diagram": "diagrams.html?language=rust#flow-contracts",
     "family": "contracts",
     "label": "Rust",
@@ -699,7 +741,7 @@
   },
   "rust-lib-mongodb": {
     "art": "lib-mongodb",
-    "description": "Read one team’s registrations",
+    "description": "Page through records by parent key",
     "diagram": "diagrams.html?language=rust#flow-lib-mongodb",
     "family": "lib-mongodb",
     "label": "Rust",
@@ -789,7 +831,7 @@
   },
   "rust-time": {
     "art": "time",
-    "description": "Ask what was known on a given date",
+    "description": "Query history by two dates",
     "diagram": "diagrams.html?language=rust#flow-time",
     "family": "time",
     "label": "Rust",
@@ -853,7 +895,7 @@
   },
   "studio": {
     "art": "studio",
-    "description": "Follow a change from storage to screen",
+    "description": "Inspect Items and SQL in a browser",
     "label": "Interactive lab",
     "page": "studio/index.html",
     "title": "Studio"
@@ -870,7 +912,7 @@
   },
   "time": {
     "art": "time",
-    "description": "Ask what was known on a given date",
+    "description": "Query history by two dates",
     "diagram": "diagrams.html?language=typescript#flow-time",
     "family": "time",
     "label": "TypeScript",
@@ -900,7 +942,7 @@
   },
   "vue": {
     "art": "vue",
-    "description": "Keep a live roster in sync",
+    "description": "Read a reactive record or page",
     "diagram": "diagrams.html?language=typescript#flow-vue",
     "family": "vue",
     "label": "TypeScript",

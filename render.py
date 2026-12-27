@@ -1,6 +1,6 @@
 """Render the organization masthead and selected README covers locally.
 
-Pass the directory containing the illustrated Fjell guide's assets. All fonts
+Pass the directory containing the Fjell guide's assets. All fonts
 and images are local. No external requests, analytics or remote dependencies.
 """
 
@@ -99,7 +99,7 @@ em {{font-style:normal;margin-inline:10px;color:#9a3f1c}}
 </style>
 <img class="art" src="{local(folder / "panorama.webp")}">
 <main><b><img class="logo" src="{local(ROOT / "brand/fjell.svg")}"><strong>Fjell</strong></b>
-<h1>One record,<br>many forms.</h1><p>TypeScript <em>·</em> Python <em>·</em> Rust</p></main>"""
+<h1>Data access<br>libraries</h1><p>TypeScript <em>·</em> Python <em>·</em> Rust</p></main>"""
     render(browser, html, ART / "fjord.jpg", 1500, 660)
 
 
